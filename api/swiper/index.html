@@ -77,5 +77,44 @@
         },
     });
 </script>
+
+
+<!--<script>
+
+    const swiper = new Swiper('.myswiper', {
+        slidesPerView: 'auto',
+        spaceBetween: 0,
+        loop: false,
+        effect:'fade',
+        speed:0,
+        allowTouchMove: true,
+        on: {
+            slideChangeTransitionStart() {
+                updateCustomClasses(swiper);
+            },
+            slideChangeTransitionEnd() {
+                updateCustomClasses(swiper);
+            }
+        }
+    });
+
+    function updateCustomClasses(swiper) {
+        swiper.slides.forEach((slide, index) => {
+            slide.classList.remove('prev', 'active', 'next');
+
+            if (index === swiper.activeIndex - 1) {
+                slide.classList.add('prev');
+            } else if (index === swiper.activeIndex) {
+                slide.classList.add('active');
+            } else if (index === swiper.activeIndex + 1) {
+                slide.classList.add('next');
+            }
+        });
+    }
+
+    // 초기 상태에서도 실행
+    updateCustomClasses(swiper);
+
+</script>-->
 </body>
 </html>
